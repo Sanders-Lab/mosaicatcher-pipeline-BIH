@@ -264,3 +264,12 @@ abs_path: "/"
 
 # Option to display all potential options - listed in config_metadata.yaml
 list_commands: False
+
+# to plot the median line on ideograms
+# Put False to disable it.
+ideogram_median_line: True
+
+# ideogram figsize width in inches
+ideogram_figsize_w: 20
+# ideogram figsize height in inches
+ideogram_figsize_h: 12

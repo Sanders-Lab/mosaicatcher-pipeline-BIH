@@ -1,0 +1,9 @@
+name: suh-py-base
+channels:
+  - conda-forge
+dependencies:
+  - polars-lts-cpu
+  - numpy
+  - tqdm
+  - seaborn
+  - matplotlib
