@@ -9,7 +9,7 @@ rule plot_raw_ideograms_cell_raw:
     conda:
         "../envs/suh_py_base.yaml"
     resources: 
-        mem_mb=32000,
+        mem_mb=get_mem_mb_heavy,
         time="01:00:00"
     params:
         ideogram_median_line=config["ideogram_median_line"],
@@ -19,7 +19,7 @@ rule plot_raw_ideograms_cell_raw:
     container: None
     shell:
         """
-        python -u workflow/scripts/strand_ideo/strand_ideo.py \
+        python -u workflow/scripts/strand-ideo/strand_ideo.py \
         --counts_dt {input.counts} \
         --cell_select {input.cell_select} \
         --cell_filt {params.cell_filt} \
@@ -40,7 +40,7 @@ rule plot_raw_ideograms_cell_filt:
     conda:
         "../envs/suh_py_base.yaml"
     resources: 
-        mem_mb=32000,
+        mem_mb=get_mem_mb_heavy,
         time="01:00:00"
     params:
         ideogram_median_line=config["ideogram_median_line"],
@@ -50,7 +50,7 @@ rule plot_raw_ideograms_cell_filt:
     container: None
     shell:
         """
-        python -u workflow/scripts/strand_ideo/strand_ideo.py \
+        python -u workflow/scripts/strand-ideo/strand_ideo.py \
         --counts_dt {input.counts} \
         --cell_select {input.cell_select} \
         --cell_filt {params.cell_filt} \
@@ -72,7 +72,7 @@ rule plot_scaled_ideograms_cell_raw:
     conda:
         "../envs/suh_py_base.yaml"
     resources: 
-        mem_mb=32000,
+        mem_mb=get_mem_mb_heavy,
         time="01:00:00"
     params:
         ideogram_median_line=config["ideogram_median_line"],
@@ -82,7 +82,7 @@ rule plot_scaled_ideograms_cell_raw:
     container: None
     shell:
         """
-        python -u workflow/scripts/strand_ideo/strand_ideo.py \
+        python -u workflow/scripts/strand-ideo/strand_ideo.py \
         --counts_dt {input.counts} \
         --cell_select {input.cell_select} \
         --cell_filt {params.cell_filt} \
@@ -105,7 +105,7 @@ rule plot_scaled_ideograms_cell_filt:
     conda:
         "../envs/suh_py_base.yaml"
     resources: 
-        mem_mb=32000,
+        mem_mb=get_mem_mb_heavy,
         time="01:00:00"
     params:
         ideogram_median_line=config["ideogram_median_line"],
@@ -115,7 +115,7 @@ rule plot_scaled_ideograms_cell_filt:
     container: None
     shell:
         """
-        python -u workflow/scripts/strand_ideo/strand_ideo.py \
+        python -u workflow/scripts/strand-ideo/strand_ideo.py \
         --counts_dt {input.counts} \
         --cell_select {input.cell_select} \
         --cell_filt {params.cell_filt} \
