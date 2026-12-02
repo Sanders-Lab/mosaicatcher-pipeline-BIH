@@ -19,7 +19,7 @@ rule plot_raw_ideograms_cell_raw:
     container: None
     shell:
         """
-        python -u workflow/scripts/strand_ideo/strand_ideo.py \
+        python -u workflow/scripts/strand-ideo/strand_ideo.py \
         --counts_dt {input.counts} \
         --cell_select {input.cell_select} \
         --cell_filt {params.cell_filt} \
@@ -50,7 +50,7 @@ rule plot_raw_ideograms_cell_filt:
     container: None
     shell:
         """
-        python -u workflow/scripts/strand_ideo/strand_ideo.py \
+        python -u workflow/scripts/strand-ideo/strand_ideo.py \
         --counts_dt {input.counts} \
         --cell_select {input.cell_select} \
         --cell_filt {params.cell_filt} \
@@ -82,7 +82,7 @@ rule plot_scaled_ideograms_cell_raw:
     container: None
     shell:
         """
-        python -u workflow/scripts/strand_ideo/strand_ideo.py \
+        python -u workflow/scripts/strand-ideo/strand_ideo.py \
         --counts_dt {input.counts} \
         --cell_select {input.cell_select} \
         --cell_filt {params.cell_filt} \
@@ -115,7 +115,7 @@ rule plot_scaled_ideograms_cell_filt:
     container: None
     shell:
         """
-        python -u workflow/scripts/strand_ideo/strand_ideo.py \
+        python -u workflow/scripts/strand-ideo/strand_ideo.py \
         --counts_dt {input.counts} \
         --cell_select {input.cell_select} \
         --cell_filt {params.cell_filt} \
